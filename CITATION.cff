@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the code or the accompanying numerical records."
+title: "The value of payload information in sampled-data robot braking under actuation delay"
+authors:
+  - family-names: "Zhu"
+    given-names: "Junwei"
+version: "1.0.0"
+type: software
+doi: "10.5281/zenodo.25521368"
+date-released: "2026-12-22"
+repository-code: "https://github.com/hhzhu22/payload-information-braking"
+license: MIT
+keywords:
+  - sampled-data control
+  - robot braking
+  - actuation delay
+  - payload uncertainty
+  - interval analysis

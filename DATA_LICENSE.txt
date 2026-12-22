@@ -1,0 +1,26 @@
+Numerical data license
+
+Copyright (c) 2026 Junwei Zhu
+SPDX-License-Identifier: CC-BY-4.0
+
+The numerical data distributed with The value of payload information in
+sampled-data robot braking under actuation delay, version 1.0.0, are licensed
+under the Creative Commons Attribution 4.0 International License.
+
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+This applies to the numerical inputs, simulation records, interval tables,
+verification outputs and plotting data in Paper2_CNSNS_Reproduction25.zip,
+including the data stored inside its nested archives. The software and its
+associated documentation are covered separately by the MIT License.
+
+When sharing the data or adaptations, give appropriate credit to Junwei Zhu,
+identify the source and version, link to the license, and indicate changes.
+Please retain the source citation and any prior modification notices.
+
+Source
+Junwei Zhu (2026). The value of payload information in sampled-data robot
+braking under actuation delay. Numerical data, version 1.0.0.
+Paper2_CNSNS_Reproduction25.zip
+SHA-256 42f96028274cd7c22f696b34596e56852e046d9faf5ba70e75e65525f98b8ff6
